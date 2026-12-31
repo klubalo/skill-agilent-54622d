@@ -1,0 +1,1619 @@
+[
+ {
+  "name": ":ACQuire:COMPlete",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:acquire",
+  "note": ""
+ },
+ {
+  "name": ":ACQuire:COUNt",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:acquire",
+  "note": "AVERage 64 lowers sample-to-sample noise 2.2 -> 0.8 mV rms; COUNt > 1 caps any record (also MAXimum) at 2000 points, COUNt 1 = high-res (12 bits, full memory: 1 M points measured)"
+ },
+ {
+  "name": ":ACQuire:MODE",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:acquire",
+  "note": "RTIMe = 100 MSa/s interpolated, ETIMe fills 5 ns/div"
+ },
+ {
+  "name": ":ACQuire:POINts",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:acquire",
+  "note": "rate x 10 div x s/div; running: 1 M points per channel, 2 M with one channel (interleaved); after :SINGle about 3x more at slow timebases (200 ms/div: 630 k -> 2 M with 2 ch, 1.23 M -> 4 M with 1 ch or POD1) - table in SKILL.md"
+ },
+ {
+  "name": ":ACQuire:SRATe",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:acquire",
+  "note": "100 MSa/s with both channels, 200 MSa/s with one, lower once the memory is full; a stopped scope reports its last record"
+ },
+ {
+  "name": ":ACQuire:TYPE",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:acquire",
+  "note": "NORMal / AVERage (12-bit data, read as WORD) / PEAK (preamble type 1: (min, max) pairs over the correct span; MAXimum works, 2 M points)"
+ },
+ {
+  "name": ":CALibrate:DATE",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:calibrate",
+  "note": ""
+ },
+ {
+  "name": ":CALibrate:LABel",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:calibrate",
+  "note": "write refused (-221) while the CAL switch is PROT"
+ },
+ {
+  "name": ":CALibrate:SWITch",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:calibrate",
+  "note": ""
+ },
+ {
+  "name": ":CALibrate:TIME",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:calibrate",
+  "note": ""
+ },
+ {
+  "name": ":CHANnel<n>:BWLimit",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:channel",
+  "note": "20 MHz limit: rise 14.8 -> 24.6 ns"
+ },
+ {
+  "name": ":CHANnel<n>:COUPling",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:channel",
+  "note": "AC removes the 0.86 V mean of a 140 Hz sine (Vpp kept), GND flattens the trace"
+ },
+ {
+  "name": ":CHANnel<n>:DISPlay",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:display / state",
+  "note": ""
+ },
+ {
+  "name": ":CHANnel<n>:IMPedance",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:channel",
+  "note": "ONEMeg only on the 54622D"
+ },
+ {
+  "name": ":CHANnel<n>:INVert",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:channel",
+  "note": ""
+ },
+ {
+  "name": ":CHANnel<n>:LABel",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "label / state",
+  "note": "-221 while a serial trigger owns the channel"
+ },
+ {
+  "name": ":CHANnel<n>:OFFSet",
+  "core": "Core",
+  "status": "hw",
+  "test": "many",
+  "note": ""
+ },
+ {
+  "name": ":CHANnel<n>:PROBe",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:channel",
+  "note": "locked by a sensed AutoProbe (-222)"
+ },
+ {
+  "name": ":CHANnel<n>:PROBe:SKEW",
+  "core": "Core",
+  "status": "na",
+  "test": "scope_test:channel",
+  "note": "54640-series only (-222 here)"
+ },
+ {
+  "name": ":CHANnel<n>:PROTection[:CLEar]",
+  "core": "Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "answers NORM; no 50-ohm input to trip on the 54622D"
+ },
+ {
+  "name": ":CHANnel<n>:RANGe",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:channel",
+  "note": "= 8 x SCALe"
+ },
+ {
+  "name": ":CHANnel<n>:SCALe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "many",
+  "note": ""
+ },
+ {
+  "name": ":CHANnel<n>:UNITs",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:channel / power",
+  "note": "VOLTs / AMPeres (not AMPere: -224); with CH2 in AMPeres MULT reads W and INT of MULT J"
+ },
+ {
+  "name": "*CLS",
+  "core": "Core",
+  "status": "hw",
+  "test": "many",
+  "note": ""
+ },
+ {
+  "name": "*DMC",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:macros",
+  "note": ""
+ },
+ {
+  "name": "*EMC",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:macros",
+  "note": ""
+ },
+ {
+  "name": "*ESE",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:status",
+  "note": ""
+ },
+ {
+  "name": "*ESR",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:status",
+  "note": "bit 4 EXE also flags a failed disk print"
+ },
+ {
+  "name": "*GMC",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:macros",
+  "note": ""
+ },
+ {
+  "name": "*IDN",
+  "core": "Core",
+  "status": "hw",
+  "test": "many",
+  "note": ""
+ },
+ {
+  "name": "*LMC",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:macros",
+  "note": ""
+ },
+ {
+  "name": "*LRN",
+  "core": "Core",
+  "status": "hw",
+  "test": "save-setup / scope_test:setup",
+  "note": "also wrapped as .SCP (floppy/IntuiLink format); a PC-made .SCP recalled by the scope from floppy matched the saved setup (40/40 subsystems), also under a free name (PCTEST.SCP)"
+ },
+ {
+  "name": "*OPC",
+  "core": "Core",
+  "status": "hw",
+  "test": "many",
+  "note": "returns before a floppy write ends"
+ },
+ {
+  "name": "*OPT",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:system",
+  "note": "module + firmware fields: 0,0 = none; N2757A A.02.31,0 = GPIB module (this unit); 0,N2758A A.XX.XX = CAN (ID/DATA trigger)"
+ },
+ {
+  "name": "*PMC",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:macros",
+  "note": ""
+ },
+ {
+  "name": "*RCL",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:setup",
+  "note": "slot backed up and restored"
+ },
+ {
+  "name": "*RST",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:setup",
+  "note": ""
+ },
+ {
+  "name": "*SAV",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:setup",
+  "note": "slot 2, restored; DEVIATION: *SAV n also overwrites trace memory PMEMn with the current display (one INTERN_n file holds setup + trace) - scope_test backs PMEM2 up and writes it back"
+ },
+ {
+  "name": "*SRE",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:status",
+  "note": ""
+ },
+ {
+  "name": "*STB",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:status",
+  "note": ""
+ },
+ {
+  "name": "*TRG",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:status",
+  "note": "DEVIATION: one acquisition, not :RUN as documented"
+ },
+ {
+  "name": "*TST",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:selftest (--slow)",
+  "note": "~60 s"
+ },
+ {
+  "name": "*WAI",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:status",
+  "note": "no-op"
+ },
+ {
+  "name": ":DIGital<n>:DISPlay",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "display / capture",
+  "note": ""
+ },
+ {
+  "name": ":DIGital<n>:LABel",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "label",
+  "note": ""
+ },
+ {
+  "name": ":DIGital<n>:POSition",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:display",
+  "note": ""
+ },
+ {
+  "name": ":DIGital<n>:THReshold",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:display",
+  "note": "sets the whole pod"
+ },
+ {
+  "name": ":DISPlay:CLEar",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:trace",
+  "note": ""
+ },
+ {
+  "name": ":DISPlay:DATA",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "screen / trace / scope_test:display",
+  "note": "read SCReen TIFF (default, 7-14 s) / BMP (38 s) + GRATicule TIFF + trace memories; trace write OK; DEVIATION: direct write <format>,GRATicule <block> refused (-103); a trace/picture over 2030 B is written in chunks merged with :MERGe (GPIB); RS-232 sends any size in one message, but after 2000 block bytes without 0xFF the scope inserts 0x00 (1999 B intact, each 0xFF resets the count), so pmem re-encodes with FF v repeat tokens and rows that cannot carry 0xFF go the chunk route; RS-232 also appends 1 byte to a stored trace"
+ },
+ {
+  "name": ":DISPlay:LABel",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "label",
+  "note": ""
+ },
+ {
+  "name": ":DISPlay:LABList",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:display",
+  "note": ""
+ },
+ {
+  "name": ":DISPlay:PERSistence",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:display",
+  "note": ""
+ },
+ {
+  "name": ":DISPlay:SOURce",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:trace",
+  "note": ""
+ },
+ {
+  "name": ":DISPlay:VECTors",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:display",
+  "note": ""
+ },
+ {
+  "name": ":FUNCtion:CENTer",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "fft",
+  "note": ""
+ },
+ {
+  "name": ":FUNCtion:DISPlay",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "fft / math",
+  "note": ""
+ },
+ {
+  "name": ":FUNCtion:OFFSet",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "fft / math",
+  "note": ""
+ },
+ {
+  "name": ":FUNCtion:OPERation",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:math / fft / power",
+  "note": "use DIFF: DIFFerentiate exceeds 12 chars (-112); INTegrate is zero at the screen centre (not at the trigger or the reference: REF LEFT/CENTer/RIGHt and a moved trigger checked)"
+ },
+ {
+  "name": ":FUNCtion:RANGe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "fft / math",
+  "note": "data clipped to this window"
+ },
+ {
+  "name": ":FUNCtion:REFerence",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:math",
+  "note": ""
+ },
+ {
+  "name": ":FUNCtion:SCALe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:math",
+  "note": ""
+ },
+ {
+  "name": ":FUNCtion:SOURce",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "fft / math / scope_test:power",
+  "note": "MULT as the INT source: integral of V x I = energy within 0.5 %"
+ },
+ {
+  "name": ":FUNCtion:SPAN",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "fft",
+  "note": ""
+ },
+ {
+  "name": ":FUNCtion:WINDow",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "fft",
+  "note": ""
+ },
+ {
+  "name": ":HARDcopy:DESTination",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:print --floppy",
+  "note": "FLOPpy verified; CENTronics needs a printer"
+ },
+ {
+  "name": ":HARDcopy:FACTors",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:print --floppy",
+  "note": ""
+ },
+ {
+  "name": ":HARDcopy:FFEed",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:print --floppy",
+  "note": ""
+ },
+ {
+  "name": ":HARDcopy:FORMat",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:print --floppy",
+  "note": "BMP, TIFF (512x349 8-bit grey) and CSV verified on the PC; one file at a time (45-60 s each); printer formats need a printer"
+ },
+ {
+  "name": ":HARDcopy:GRAYscale",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:print --floppy",
+  "note": "CSV refuses GRAYscale ON (-221)"
+ },
+ {
+  "name": ":MARKer:MODE",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": ""
+ },
+ {
+  "name": ":MARKer:X1Position",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": "switches the cursors to MANual itself; positions snap to display pixels (4 us at 200 us/div)"
+ },
+ {
+  "name": ":MARKer:X1Y1source",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": ""
+ },
+ {
+  "name": ":MARKer:X2Position",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": ""
+ },
+ {
+  "name": ":MARKer:X2Y2source",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": ""
+ },
+ {
+  "name": ":MARKer:XDELta",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": "cursors on the TEDGe rising/falling edge -> XDELta = PWIDth within a pixel"
+ },
+ {
+  "name": ":MARKer:Y1Position",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": ""
+ },
+ {
+  "name": ":MARKer:Y2Position",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": ""
+ },
+ {
+  "name": ":MARKer:YDELta",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:markers",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:CLEar",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:measure",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:COUNter",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test:digital_meas / scope_test:counter",
+  "note": "works on Dn too; counts crossings of the source's own trigger level (EDGE:LEVel? <src>) - every one: crosstalk from a square next to it raised a 138 Hz sine to 666-817 Hz, HFReject gives 138.13 Hz; a level outside the signal answers 9.9E37 within 0.5 s, no hang (GPIB 2026-12-06; the hang is NORMal sweep without triggers, refused by check_data_ready) - measure says why (counter_check) and warns when COUNter and FREQuency disagree"
+ },
+ {
+  "name": ":MEASure:DEFine",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:measure / cli_check",
+  "note": "DELay with a falling edge needs DELay? + CLEar first (define_delay); THResholds STANdard / PERCent / ABSolute set and read back (define_thresholds, measure --thresholds)"
+ },
+ {
+  "name": ":MEASure:DELay",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:measure",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:DUTYcycle",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:FALLtime",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:FREQuency",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:NWIDth",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:OVERshoot",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:PERiod",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:PHASe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:measure",
+  "note": "DAC cosine generator on both channels: 0 / 180 deg (inverted) within 5 deg"
+ },
+ {
+  "name": ":MEASure:PREShoot",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:PWIDth",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:RISetime",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:SHOW",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:measure",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:SOURce",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:measure",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:TEDGe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:TVALue",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:VAMPlitude",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:VAVerage",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:channel / measure",
+  "note": "QUIRK: on a periodic signal 1-13 % of the records give a value over a wrong interval (DAC sine 0.86 V mean -> 0.48 V), whatever the trigger, sweep or coupling; the data are right and a re-query repeats it - take the median of several records (measure --median N / measure_median)"
+ },
+ {
+  "name": ":MEASure:VBASe",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:VMAX",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:VMIN",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:VPP",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:VRMS",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:measure",
+  "note": "RMS(dc), DC included; same wrong-interval quirk as VAVerage (0.54 instead of 1.03 V in the same records)"
+ },
+ {
+  "name": ":MEASure:VTIMe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:VTOP",
+  "core": "Core",
+  "status": "hw",
+  "test": "measure / manual / rig_test",
+  "note": ""
+ },
+ {
+  "name": ":MEASure:XMAX",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:measure / fft --peak",
+  "note": "on an FFT: frequency of the strongest point (display grid); :MEASure:VMAX? FUNCtion = its level, within 0.1 dB of the time-domain rms of DAC sines (finer than the 8-bit trace)"
+ },
+ {
+  "name": ":MEASure:XMIN",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:measure",
+  "note": ""
+ },
+ {
+  "name": ":POD<n>:DISPlay",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test",
+  "note": ""
+ },
+ {
+  "name": ":POD<n>:THReshold",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test / rig_test:threshold",
+  "note": "D1 switches +38..+57 mV above the setting over 0.5-3.0 V (CH1 on the same DAC as reference; spec +-(100 mV + 3 %)), hysteresis < 13 mV, no chatter"
+ },
+ {
+  "name": ":ACTivity",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:map",
+  "note": "read once to flush old edges"
+ },
+ {
+  "name": ":AER",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:status / acquire_single",
+  "note": "event latch = the reliable armed signal (:OPER? bit 5 lasts ~0.1 s); a running scope re-arms all the time - :STOP before clearing it; :TER? read at the arming instant sometimes says +1 with nothing triggered (alone or compound)"
+ },
+ {
+  "name": ":AUToscale",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:setup",
+  "note": ""
+ },
+ {
+  "name": ":BLANk",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:display",
+  "note": ""
+ },
+ {
+  "name": ":CDISplay",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:trace",
+  "note": ""
+ },
+ {
+  "name": ":DIGitize",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:setup",
+  "note": "blocks the link without a trigger"
+ },
+ {
+  "name": ":MERGe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:trace",
+  "note": "copies the DISPLAY into the pixel memory; the scope encodes the copy itself, so the memory can hold more than one transfer (33198 B measured) and repeated merges accumulate - the route for a picture or a trace too big for one 2048-byte transfer"
+ },
+ {
+  "name": ":OPEE",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:status",
+  "note": ""
+ },
+ {
+  "name": ":OPER",
+  "core": "Core",
+  "status": "hw",
+  "test": "acquire_single",
+  "note": ""
+ },
+ {
+  "name": ":OVLenable",
+  "core": "Non-Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "answers; 50-ohm overload exists only on the 54640"
+ },
+ {
+  "name": ":OVLRegister",
+  "core": "Non-Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "always 0 here"
+ },
+ {
+  "name": ":PRINt",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:print",
+  "note": "PRINt? BMP 180 kB/38 s; :PRINt to floppy"
+ },
+ {
+  "name": ":RUN",
+  "core": "Core",
+  "status": "hw",
+  "test": "many",
+  "note": ""
+ },
+ {
+  "name": ":SERial",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:system",
+  "note": ""
+ },
+ {
+  "name": ":SINGle",
+  "core": "Core",
+  "status": "hw",
+  "test": "acquire_single",
+  "note": ""
+ },
+ {
+  "name": ":STATus",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:display",
+  "note": "used by check_data_ready: undisplayed CHANn/FUNC is refused before a data read"
+ },
+ {
+  "name": ":STOP",
+  "core": "Core",
+  "status": "hw",
+  "test": "many",
+  "note": ""
+ },
+ {
+  "name": ":TER",
+  "core": "Core",
+  "status": "hw",
+  "test": "acquire_single / scope_test:counter",
+  "note": "check_data_ready reads it once to drop a stale latch, then needs a fresh trigger before a data or :MEASure query in NORMal sweep"
+ },
+ {
+  "name": ":VIEW",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:display / trace",
+  "note": ""
+ },
+ {
+  "name": ":SYSTem:DATE",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "clock",
+  "note": ""
+ },
+ {
+  "name": ":SYSTem:DSP",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "message / scope_test:system",
+  "note": "the command only; DEVIATION: the query (last on-screen advisory per the Programmer's Guide) is -113 on A.02.31"
+ },
+ {
+  "name": ":SYSTem:ERRor",
+  "core": "Core",
+  "status": "hw",
+  "test": "errors",
+  "note": ""
+ },
+ {
+  "name": ":SYSTem:LOCK",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:system",
+  "note": ""
+ },
+ {
+  "name": ":SYSTem:SETup",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:setup",
+  "note": "restores raw and .SCP setups; setups the scope saved to floppy loaded without errors"
+ },
+ {
+  "name": ":SYSTem:TIME",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "clock",
+  "note": ""
+ },
+ {
+  "name": ":TIMebase:MODE",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:timebase",
+  "note": "MAIN/WINDow/ROLL (>= 500 ms/div); DEVIATION: waveform preamble/data also answer outside MAIN (WINDow returns the zoom window's data, XY and ROLL the main record); XY verified with DAC circle (cos/sin), 0/180 deg diagonals and a streamed vector video; timebase off in XY (SCALe -> -222), display keeps only ~20-60 ms; Z axis = EXT > 1.4 V blanks the trace (whole / half circle in step with the DACs); WINDow measurements: VMAX/VMIN/VPP/X at Max from the window, VAVerage/VRMS/FREQuency without a full period in it from the main record (scope_test:zoom)"
+ },
+ {
+  "name": ":TIMebase:POSition",
+  "core": "Core",
+  "status": "hw",
+  "test": "many / manual",
+  "note": ""
+ },
+ {
+  "name": ":TIMebase:RANGe",
+  "core": "Core",
+  "status": "hw",
+  "test": "many / manual",
+  "note": ""
+ },
+ {
+  "name": ":TIMebase:REFerence",
+  "core": "Core",
+  "status": "hw",
+  "test": "many / manual",
+  "note": ""
+ },
+ {
+  "name": ":TIMebase:SCALe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "many / manual",
+  "note": ""
+ },
+ {
+  "name": ":TIMebase:WINDow:POSition",
+  "core": "Core",
+  "status": "hw",
+  "test": "many / manual",
+  "note": ""
+ },
+ {
+  "name": ":TIMebase:WINDow:RANGe",
+  "core": "Core",
+  "status": "hw",
+  "test": "many / manual",
+  "note": ""
+ },
+ {
+  "name": ":TIMebase:WINDow:SCALe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "many / manual",
+  "note": ""
+ },
+ {
+  "name": ":TRIGger: HFReject",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:trigger",
+  "note": "50 kHz low-pass: removes wrong-slope triggers on DAC code steps (20 -> 0 of 20); also keeps the counter from counting crosstalk and DAC steps (scope_test:counter)"
+ },
+ {
+  "name": ":TRIGger:HOLDoff",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test:holdoff",
+  "note": "first pulse of a burst"
+ },
+ {
+  "name": ":TRIGger:MODE",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test",
+  "note": "USB not supported by FW A.02.31"
+ },
+ {
+  "name": ":TRIGger: NREJect",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:trigger",
+  "note": "hysteresis: wrong-slope triggers on DAC steps 6-8 -> 0-1 of 20 on a quiet rig, 13 -> 9 with more noise; trigger point moves 10-40 mV"
+ },
+ {
+  "name": ":TRIGger:PATTern",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test:pattern / analog_src",
+  "note": "always send the edge part; analog bits (CHAN1/CHAN2 vs their trigger levels) verified"
+ },
+ {
+  "name": ":TRIGger: SWEep",
+  "core": "Core",
+  "status": "hw",
+  "test": "many",
+  "note": "AUTO / NORMal; AUTLevel accepted and read back"
+ },
+ {
+  "name": ":TRIGger:CAN:ACKNowledge",
+  "core": "Non-Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "accepted; only used by the N2758A module"
+ },
+ {
+  "name": ":TRIGger:CAN:PATTern:DATA",
+  "core": "Non-Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "accepted; ID/DATA triggering needs the N2758A (-220)"
+ },
+ {
+  "name": ":TRIGger:CAN:PATTern:DATA:LENGth",
+  "core": "Non-Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "accepted; ID/DATA triggering needs the N2758A (-220)"
+ },
+ {
+  "name": ":TRIGger:CAN:PATTern:ID",
+  "core": "Non-Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "accepted; ID/DATA triggering needs the N2758A (-220)"
+ },
+ {
+  "name": ":TRIGger:CAN:PATTern:ID:MODE",
+  "core": "Non-Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "accepted; ID/DATA triggering needs the N2758A (-220)"
+ },
+ {
+  "name": ":TRIGger:CAN:SAMPlepoint",
+  "core": "Non-Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "accepted; only used by the N2758A module"
+ },
+ {
+  "name": ":TRIGger:CAN:SIGNal:BAUDrate",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:can",
+  "note": ""
+ },
+ {
+  "name": ":TRIGger:CAN:SIGNal:DEFinition",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:can",
+  "note": ""
+ },
+ {
+  "name": ":TRIGger:CAN:SOURce",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:can",
+  "note": ""
+ },
+ {
+  "name": ":TRIGger:CAN:TRIGger",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:can",
+  "note": "SOF only; IDData/DATA/ERRor -220 without N2758A"
+ },
+ {
+  "name": ":TRIGger:DURation:GREaterthan",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:duration / analog_src",
+  "note": "also with CHAN1 in the pattern"
+ },
+ {
+  "name": ":TRIGger:DURation:LESSthan",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:duration / analog_src",
+  "note": "also with CHAN1 in the pattern"
+ },
+ {
+  "name": ":TRIGger:DURation:PATTern",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:duration / analog_src",
+  "note": "also with CHAN1 in the pattern"
+ },
+ {
+  "name": ":TRIGger:DURation:QUALifier",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:duration / analog_src",
+  "note": "also with CHAN1 in the pattern"
+ },
+ {
+  "name": ":TRIGger:DURation:RANGe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:duration / analog_src",
+  "note": "also with CHAN1 in the pattern"
+ },
+ {
+  "name": ":TRIGger:[EDGE:]COUPling",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:trigger",
+  "note": "AC: level counts from the mean; LFReject = same filter as REJect LFReject (REJ OFF afterwards switches it off)"
+ },
+ {
+  "name": ":TRIGger:[EDGE:]LEVel",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:trigger / rig_test:ext / analog_src",
+  "note": "accuracy within 60 mV on CH1; `<level>,CHANn` sets another channel's level without changing the source - the thresholds of serial/pattern triggers on CH1/CH2; the query takes a source too (CHANnel2, DIGital0 = pod threshold, EXTernal)"
+ },
+ {
+  "name": ":TRIGger:[EDGE:]REJect",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:trigger / rig_test:ext",
+  "note": "sine 140 Hz/20 kHz/300 kHz: HFR fires 1/1/0, LFR (50 kHz high-pass, level from the mean) 0/0/1; HFR blocks a 300 kHz square on EXT"
+ },
+ {
+  "name": ":TRIGger:[EDGE:]SLOPe",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test / scope_test",
+  "note": ""
+ },
+ {
+  "name": ":TRIGger:[EDGE:]SOURce",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test / scope_test",
+  "note": ""
+ },
+ {
+  "name": ":TRIGger:GLITch:GREaterthan",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:glitch / pulse_width",
+  "note": "fires at the end of the pulse; LESS/GREater bisection measures 25 ns pulses within 1 ns"
+ },
+ {
+  "name": ":TRIGger:GLITch:LESSthan",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:glitch / pulse_width",
+  "note": "fires at the end of the pulse; LESS/GREater bisection measures 25 ns pulses within 1 ns"
+ },
+ {
+  "name": ":TRIGger:GLITch:LEVel",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:trigger",
+  "note": "analog source; catches the ~200 ns DAC spike on CH1"
+ },
+ {
+  "name": ":TRIGger:GLITch:POLarity",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:glitch / pulse_width",
+  "note": "fires at the end of the pulse; LESS/GREater bisection measures 25 ns pulses within 1 ns"
+ },
+ {
+  "name": ":TRIGger:GLITch:QUALifier",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:glitch / pulse_width",
+  "note": "fires at the end of the pulse; LESS/GREater bisection measures 25 ns pulses within 1 ns"
+ },
+ {
+  "name": ":TRIGger:GLITch:RANGe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:glitch / pulse_width",
+  "note": "fires at the end of the pulse; LESS/GREater bisection measures 25 ns pulses within 1 ns"
+ },
+ {
+  "name": ":TRIGger:GLITch:SOURce",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:glitch / pulse_width",
+  "note": "fires at the end of the pulse; LESS/GREater bisection measures 25 ns pulses within 1 ns"
+ },
+ {
+  "name": ":TRIGger:IIC:PATTern:ADDRess",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:i2c / i2c_ext / analog_src",
+  "note": "also with SCL/SDA on CH1/CH2"
+ },
+ {
+  "name": ":TRIGger:IIC:PATTern:DATA",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:i2c / i2c_ext / analog_src",
+  "note": "also with SCL/SDA on CH1/CH2"
+ },
+ {
+  "name": ":TRIGger:IIC:SOURce:CLOCk",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:i2c / i2c_ext / analog_src",
+  "note": "also with SCL/SDA on CH1/CH2"
+ },
+ {
+  "name": ":TRIGger:IIC:SOURce:DATA",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:i2c / i2c_ext / analog_src",
+  "note": "also with SCL/SDA on CH1/CH2"
+ },
+ {
+  "name": ":TRIGger:IIC:TRIGger:QUALifier",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:i2c_ext",
+  "note": "EEPROM: every read byte compared"
+ },
+ {
+  "name": ":TRIGger:IIC:TRIGger[:TYPE]",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:i2c / i2c_ext",
+  "note": "EEPROM type must be READE (-224 for READEeprom)"
+ },
+ {
+  "name": ":TRIGger:LIN:SIGNal:BAUDrate",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:lin / analog_src",
+  "note": "sync break only; also on CH1"
+ },
+ {
+  "name": ":TRIGger:LIN:SIGNal:DEFinition",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:lin / analog_src",
+  "note": "sync break only; also on CH1"
+ },
+ {
+  "name": ":TRIGger:LIN:SOURce",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:lin / analog_src",
+  "note": "sync break only; also on CH1"
+ },
+ {
+  "name": ":TRIGger:LIN:TRIGger",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:lin / analog_src",
+  "note": "sync break only; also on CH1"
+ },
+ {
+  "name": ":TRIGger:SEQuence:COUNt",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:sequence",
+  "note": "edge count restarts on every FIND"
+ },
+ {
+  "name": ":TRIGger:SEQuence:EDGE",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:sequence",
+  "note": "edge count restarts on every FIND"
+ },
+ {
+  "name": ":TRIGger:SEQuence:FIND",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:sequence",
+  "note": "edge count restarts on every FIND"
+ },
+ {
+  "name": ":TRIGger:SEQuence:PATTern",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:sequence",
+  "note": "edge count restarts on every FIND"
+ },
+ {
+  "name": ":TRIGger:SEQuence:RESet",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:sequence",
+  "note": "edge count restarts on every FIND"
+ },
+ {
+  "name": ":TRIGger:SEQuence:TIMer",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:sequence",
+  "note": "edge count restarts on every FIND"
+ },
+ {
+  "name": ":TRIGger:SEQuence:TRIGger",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:sequence",
+  "note": "edge count restarts on every FIND"
+ },
+ {
+  "name": ":TRIGger:SPI:CLOCk:SLOPe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:spi / analog_src",
+  "note": "also clock/MOSI on CH1/CH2 with CS on D14"
+ },
+ {
+  "name": ":TRIGger:SPI:CLOCk:TIMeout",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:spi_timeout",
+  "note": ""
+ },
+ {
+  "name": ":TRIGger:SPI:FRAMing",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test",
+  "note": "NOTChipselect exceeds 12 chars - use NOTC"
+ },
+ {
+  "name": ":TRIGger:SPI:PATTern:DATA",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:spi",
+  "note": "first N bits after CS, first bit = pattern LSB"
+ },
+ {
+  "name": ":TRIGger:SPI:PATTern:WIDth",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:spi / analog_src",
+  "note": "also clock/MOSI on CH1/CH2 with CS on D14"
+ },
+ {
+  "name": ":TRIGger:SPI:SOURce:CLOCk",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:spi / analog_src",
+  "note": "also clock/MOSI on CH1/CH2 with CS on D14"
+ },
+ {
+  "name": ":TRIGger:SPI:SOURce:DATA",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:spi / analog_src",
+  "note": "also clock/MOSI on CH1/CH2 with CS on D14"
+ },
+ {
+  "name": ":TRIGger:SPI:SOURce:FRAMe",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:spi / analog_src",
+  "note": "also clock/MOSI on CH1/CH2 with CS on D14"
+ },
+ {
+  "name": ":TRIGger:TV:LINE",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:tv",
+  "note": "PAL + NTSC sync from RMT: FIELD1/2 pick the right field, LINEField1/2 line N exact to 0.02 line, ALLLines on every sync pulse"
+ },
+ {
+  "name": ":TRIGger:TV:MODE",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:tv",
+  "note": "PAL + NTSC sync from RMT: FIELD1/2 pick the right field, LINEField1/2 line N exact to 0.02 line, ALLLines on every sync pulse"
+ },
+ {
+  "name": ":TRIGger:TV:POLarity",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:tv",
+  "note": "PAL + NTSC sync from RMT: FIELD1/2 pick the right field, LINEField1/2 line N exact to 0.02 line, ALLLines on every sync pulse"
+ },
+ {
+  "name": ":TRIGger:TV:SOURce",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:tv",
+  "note": "PAL + NTSC sync from RMT: FIELD1/2 pick the right field, LINEField1/2 line N exact to 0.02 line, ALLLines on every sync pulse"
+ },
+ {
+  "name": ":TRIGger:TV:STANdard",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "scope_test:tv",
+  "note": "PAL + NTSC sync from RMT: FIELD1/2 pick the right field, LINEField1/2 line N exact to 0.02 line, ALLLines on every sync pulse"
+ },
+ {
+  "name": ":TRIGger:USB:SOURce:DMINus",
+  "core": "Non-Core",
+  "status": "na",
+  "test": "",
+  "note": "not supported by FW A.02.31 (-310)"
+ },
+ {
+  "name": ":TRIGger:USB:SOURce:DPLus",
+  "core": "Non-Core",
+  "status": "na",
+  "test": "",
+  "note": "not supported by FW A.02.31 (-310)"
+ },
+ {
+  "name": ":TRIGger:USB:SPEed",
+  "core": "Non-Core",
+  "status": "na",
+  "test": "",
+  "note": "not supported by FW A.02.31 (-310)"
+ },
+ {
+  "name": ":TRIGger:USB:TRIGger",
+  "core": "Non-Core",
+  "status": "na",
+  "test": "",
+  "note": "not supported by FW A.02.31 (-310)"
+ },
+ {
+  "name": ":EXTernal:BWLimit",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:external",
+  "note": "compatibility only: 1 -> -220, always reads 0; use HF reject to limit EXT"
+ },
+ {
+  "name": ":EXTernal:IMPedance",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test:ext / scope_test:external",
+  "note": "EXT = GPIO4 (1x or 10x, detected by the tests): level, HF reject, AC coupling, both slopes and the XY Z axis (> 1.4 V at the connector blanks) verified; no AutoProbe - set :EXTernal:PROBe; level range +-2 V x probe, clamped beyond (reads back unchanged)"
+ },
+ {
+  "name": ":EXTernal:PROBe",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test:ext / scope_test:external",
+  "note": "EXT = GPIO4 (1x or 10x, detected by the tests): level, HF reject, AC coupling, both slopes and the XY Z axis (> 1.4 V at the connector blanks) verified; no AutoProbe - set :EXTernal:PROBe; level range +-2 V x probe, clamped beyond (reads back unchanged)"
+ },
+ {
+  "name": ":EXTernal:PROTection[:CLEar]",
+  "core": "Core",
+  "status": "cfg",
+  "test": "scope_test:config",
+  "note": "answers NORM; nothing to trip"
+ },
+ {
+  "name": ":EXTernal:RANGe",
+  "core": "Core",
+  "status": "hw",
+  "test": "rig_test:ext / scope_test:external",
+  "note": "EXT = GPIO4 (1x or 10x, detected by the tests): level, HF reject, AC coupling, both slopes and the XY Z axis (> 1.4 V at the connector blanks) verified; no AutoProbe - set :EXTernal:PROBe; level range +-2 V x probe, clamped beyond (reads back unchanged)"
+ },
+ {
+  "name": ":EXTernal:UNITs",
+  "core": "Non-Core",
+  "status": "hw",
+  "test": "rig_test:ext / scope_test:external",
+  "note": "EXT = GPIO4 (1x or 10x, detected by the tests): level, HF reject, AC coupling, both slopes and the XY Z axis (> 1.4 V at the connector blanks) verified; no AutoProbe - set :EXTernal:PROBe; level range +-2 V x probe, clamped beyond (reads back unchanged)"
+ },
+ {
+  "name": ":WAVeform:BYTeorder",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:COUNt",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:DATA",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:FORMat",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": "WORD keeps the 12 bits of averaged/high-res data (BYTE truncates; capture switches by itself); the preamble y scaling differs between BYTE and WORD - re-read it after switching"
+ },
+ {
+  "name": ":WAVeform:POINts",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:PREamble",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": "type 0 NORMal / 1 PEAK (min, max pairs) / 2 AVERage; a mixed channel + pod MAXimum record has equal points, xinc and xorigin"
+ },
+ {
+  "name": ":WAVeform:SOURce",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:TYPE",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:UNSigned",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:VIEW",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:XINCrement",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:XORigin",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:XREFerence",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:YINCrement",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:YORigin",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ },
+ {
+  "name": ":WAVeform:YREFerence",
+  "core": "Core",
+  "status": "hw",
+  "test": "scope_test:waveform / capture",
+  "note": ""
+ }
+]

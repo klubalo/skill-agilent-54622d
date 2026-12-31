@@ -1,0 +1,183 @@
+{
+ "label": "windows-rs232-l4",
+ "when": "2026-12-08 20:26",
+ "env": {
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.11",
+  "idn": "AGILENT TECHNOLOGIES,54622D,US00000000,A.02.31",
+  "transport": "SerialTransport",
+  "port": "COM5",
+  "baud": 57600,
+  "fast_lf": true,
+  "pyserial": "3.5",
+  "pyusb": "1.3.1",
+  "skill_sha1": "f9275c890e"
+ },
+ "rows": {
+  "B: connect (open + sync)": {
+   "s": 0.01415659999474883,
+   "bytes": null,
+   "note": ""
+  },
+  "A: *IDN? round trip (median 20)": {
+   "s": 0.01230760000180453,
+   "bytes": null,
+   "note": ""
+  },
+  "A: :TIMebase:SCALe? (median 20)": {
+   "s": 0.006009700009599328,
+   "bytes": null,
+   "note": ""
+  },
+  "A: :MEASure:VPP? (median 10)": {
+   "s": 0.014957100036554039,
+   "bytes": null,
+   "note": ""
+  },
+  "A: *LRN? (median 3)": {
+   "s": 0.422015400021337,
+   "bytes": 1950,
+   "note": ""
+  },
+  "A: waveform 1000 pts BYTE (median 3)": {
+   "s": 0.2319300000090152,
+   "bytes": 1000,
+   "note": ""
+  },
+  "A: waveform 2000 pts WORD (median 3)": {
+   "s": 0.8564039000775665,
+   "bytes": 4000,
+   "note": ""
+  },
+  "A: TIFF GRATicule (1-bit)": {
+   "s": 1.149389399914071,
+   "bytes": 4467,
+   "note": ""
+  },
+  "A: TIFF SCReen (8-bit)": {
+   "s": 8.3791108999867,
+   "bytes": 27418,
+   "note": ""
+  },
+  "A: BMP (:PRINt? BMP)": {
+   "s": 37.528338900068775,
+   "bytes": 179766,
+   "note": ""
+  },
+  "B: state() snapshot (median 3)": {
+   "s": 0.8962443000636995,
+   "bytes": null,
+   "note": ""
+  },
+  "B: restore_state() (median 3)": {
+   "s": 0.45798910001758486,
+   "bytes": null,
+   "note": ""
+  },
+  "B: trigger_edge AUTO (median 5)": {
+   "s": 0.021002399967983365,
+   "bytes": null,
+   "note": ""
+  },
+  "B: acquire_single 200 us/div (median 5)": {
+   "s": 0.09209990000817925,
+   "bytes": null,
+   "note": ""
+  },
+  "B: measure FREQuency (median 5)": {
+   "s": 0.0357568000908941,
+   "bytes": null,
+   "note": ""
+  },
+  "B: errors() empty (median 5)": {
+   "s": 0.0065902000060305,
+   "bytes": null,
+   "note": ""
+  },
+  "B: capture analog 1000 pts (median 5)": {
+   "s": 0.27818950009532273,
+   "bytes": null,
+   "note": ""
+  },
+  "B: capture POD1 1000 pts (median 5)": {
+   "s": 0.28333999996539205,
+   "bytes": null,
+   "note": ""
+  },
+  "B: learn *LRN? (median 5)": {
+   "s": 0.42205339996144176,
+   "bytes": null,
+   "note": ""
+  },
+  "B: restore :SYSTem:SETup + sync (median 3)": {
+   "s": 0.4050866999896243,
+   "bytes": null,
+   "note": ""
+  },
+  "B: screen_image() default (median 2)": {
+   "s": 8.57081444998039,
+   "bytes": null,
+   "note": ""
+  },
+  "C: write_trace trace 1370 B (scope-made)": {
+   "s": 0.2501882000360638,
+   "bytes": 1370,
+   "note": "pixels OK"
+  },
+  "C: read_trace after trace 1370 B (scope-made)": {
+   "s": 0.2970157000236213,
+   "bytes": 1371,
+   "note": ""
+  },
+  "C: write_trace trace 4473 B (scope-made)": {
+   "s": 0.8046290000202134,
+   "bytes": 4473,
+   "note": "pixels OK"
+  },
+  "C: read_trace after trace 4473 B (scope-made)": {
+   "s": 0.945904599968344,
+   "bytes": 4476,
+   "note": ""
+  },
+  "C: write_trace trace 31861 B (scope-made)": {
+   "s": 5.55134389991872,
+   "bytes": 31861,
+   "note": "pixels OK"
+  },
+  "C: read_trace after trace 31861 B (scope-made)": {
+   "s": 6.660886300029233,
+   "bytes": 31874,
+   "note": ""
+  },
+  "C: write_trace trace 5766 B dither (no 0xFF carriers)": {
+   "s": 6.6514072000281885,
+   "bytes": 5766,
+   "note": "pixels OK"
+  },
+  "C: read_trace after trace 5766 B dither (no 0xFF carriers)": {
+   "s": 1.2134125999873504,
+   "bytes": 5766,
+   "note": ""
+  },
+  "C: write_picture small (sine line)": {
+   "s": 2.5200950000435114,
+   "bytes": 4196,
+   "note": "memories [0], screen OK"
+  },
+  "C: write_picture sparse 180 rows": {
+   "s": 8.231741499970667,
+   "bytes": 19334,
+   "note": "memories [0], screen OK"
+  },
+  "C: write_picture noise full screen": {
+   "s": 13.487357000005431,
+   "bytes": 33198,
+   "note": "memories [0], screen OK"
+  },
+  "C: write_picture dither 40 rows": {
+   "s": 6.424029599991627,
+   "bytes": 5766,
+   "note": "memories [0], screen OK"
+  }
+ }
+}

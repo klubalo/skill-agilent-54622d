@@ -1,0 +1,8 @@
+{
+  "name": "skill-agilent-54622d",
+  "description": "The agilent-54622d skill",
+  "owner": { "name": "klubalo", "url": "https://github.com/klubalo" },
+  "plugins": [
+    { "name": "agilent-54622d", "source": "./", "description": "Drive an Agilent 54622D oscilloscope over RS-232 or GPIB" }
+  ]
+}

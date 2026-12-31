@@ -1,0 +1,1822 @@
+[
+  {
+    "name": ":ACQuire:COMPlete",
+    "core": "Core",
+    "subsystem": "ACQuire",
+    "syntax": "ACQuire:COMPlete <complete>",
+    "summary": "Percentage of time buckets that must hold data before an acquisition counts as complete."
+  },
+  {
+    "name": ":ACQuire:COUNt <count>",
+    "core": "Core",
+    "subsystem": "ACQuire",
+    "syntax": "ACQuire:COUNt <count>",
+    "summary": "Number of acquisitions averaged in AVERage mode."
+  },
+  {
+    "name": ":ACQuire:MODE",
+    "core": "Core",
+    "subsystem": "ACQuire",
+    "syntax": "ACQuire:MODE <mode>",
+    "summary": "Real-time or equivalent-time sampling."
+  },
+  {
+    "name": ":ACQuire:POINts",
+    "core": "Core",
+    "subsystem": "ACQuire",
+    "syntax": "ACQuire:POINts?",
+    "summary": "Number of points in the current acquisition record (query)."
+  },
+  {
+    "name": ":ACQuire:SRATe",
+    "core": "Core",
+    "subsystem": "ACQuire",
+    "syntax": "ACQuire:SRATe?",
+    "summary": "Current sample rate (query)."
+  },
+  {
+    "name": ":ACQuire:TYPE",
+    "core": "Core",
+    "subsystem": "ACQuire",
+    "syntax": "ACQuire:TYPE <type>",
+    "summary": "Acquisition type: NORMal, AVERage or PEAK detect."
+  },
+  {
+    "name": ":CALibrate:DATE",
+    "core": "Non-Core",
+    "subsystem": "CALibrate",
+    "syntax": "CALibrate:DATE?",
+    "summary": "Date of the last calibration (query)."
+  },
+  {
+    "name": ":CALibrate:LABel",
+    "core": "Non-Core",
+    "subsystem": "CALibrate",
+    "syntax": "CALibrate:LABel <string>",
+    "summary": "Free-text calibration label (up to 32 characters) kept in the scope."
+  },
+  {
+    "name": ":CALibrate:SWITch",
+    "core": "Non-Core",
+    "subsystem": "CALibrate",
+    "syntax": "CALibrate:SWITch?",
+    "summary": "State of the rear-panel calibration protect switch (query)."
+  },
+  {
+    "name": ":CALibrate:TIME",
+    "core": "Non-Core",
+    "subsystem": "CALibrate",
+    "syntax": "CALibrate:TIME?",
+    "summary": "Time of the last calibration (query)."
+  },
+  {
+    "name": ":CHANnel:ACTivity",
+    "core": "Obsolete",
+    "subsystem": "CHANnel",
+    "syntax": "CHANnel:ACTivity",
+    "summary": "Old form of :ACTivity: clear and read the digital edge activity."
+  },
+  {
+    "name": ":CHANnel:LABel",
+    "core": "Obsolete",
+    "subsystem": "CHANnel",
+    "syntax": "CHANnel:LABel <source_text><string>",
+    "summary": "Old form of setting a channel label."
+  },
+  {
+    "name": ":CHANnel:THReshold",
+    "core": "Obsolete",
+    "subsystem": "CHANnel",
+    "syntax": "CHANnel:THReshold <channel group>, <threshold type> [, <value>]",
+    "summary": "Old form of setting the logic threshold of a digital channel group."
+  },
+  {
+    "name": ":CHANnel<n>:BWLimit",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:BWLimit <bwlimit>",
+    "summary": "20 MHz bandwidth limit of an analog channel on/off."
+  },
+  {
+    "name": ":CHANnel<n>:COUPling",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:COUPling <coupling>",
+    "summary": "Input coupling of an analog channel: AC or DC."
+  },
+  {
+    "name": ":CHANnel<n>:DISPlay",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:DISPlay <display value>",
+    "summary": "Show or hide an analog channel."
+  },
+  {
+    "name": ":CHANnel<n>:IMPedance",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:IMPedance <impedance>",
+    "summary": "Input impedance of an analog channel: 1 Mohm or 50 ohm."
+  },
+  {
+    "name": ":CHANnel<n>:INPut",
+    "core": "Obsolete",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:INPut <inpedance>",
+    "summary": "Old form of setting the input impedance."
+  },
+  {
+    "name": ":CHANnel<n>:INVert",
+    "core": "Non-Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:INVert <invert value>",
+    "summary": "Invert an analog channel's waveform."
+  },
+  {
+    "name": ":CHANnel<n>:LABel",
+    "core": "Non-Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:LABel <string>",
+    "summary": "Label text shown for an analog channel."
+  },
+  {
+    "name": ":CHANnel<n>:OFFSet",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:OFFSet <offset> [<suffix>]",
+    "summary": "Vertical offset (centre-screen value) of an analog channel."
+  },
+  {
+    "name": ":CHANnel<n>:PMODe",
+    "core": "Obsolete",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:PMODe <pmode value>",
+    "summary": "Old form: automatic or manual probe sensing."
+  },
+  {
+    "name": ":CHANnel<n>:PROBe",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:PROBe <attenuation>",
+    "summary": "Probe attenuation factor of an analog channel."
+  },
+  {
+    "name": ":CHANnel<n>:PROBe:SKEW",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:PROBe:SKEW <skew value>",
+    "summary": "Probe skew (time offset) of an analog channel."
+  },
+  {
+    "name": ":CHANnel2:SKEW",
+    "core": "Obsolete",
+    "subsystem": "CHANnel2",
+    "syntax": "CHANnel2:SKEW <skew value>",
+    "summary": "Old form of the channel 2 skew setting."
+  },
+  {
+    "name": ":CHANnel<n>:PROTection[:CLEar]",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:PROTection[:CLEar]",
+    "summary": "Reset the 50-ohm input overload protection of a channel."
+  },
+  {
+    "name": ":CHANnel<n>:RANGe",
+    "core": "Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:RANGe <range>[<suffix>]",
+    "summary": "Full-scale vertical range of an analog channel."
+  },
+  {
+    "name": ":CHANnel<n>:SCALe",
+    "core": "Non-Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:SCALe <scale>[<suffix>]",
+    "summary": "Vertical scale (units per division) of an analog channel."
+  },
+  {
+    "name": ":CHANnel<n>:UNITs",
+    "core": "Non-Core",
+    "subsystem": "CHANnel<n>",
+    "syntax": "CHANnel<n>:UNITs <units>",
+    "summary": "Measurement units of an analog channel: volts or amperes."
+  },
+  {
+    "name": "*CLS (Clear Status)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*CLS",
+    "summary": "Clear the status registers and the error queue."
+  },
+  {
+    "name": "*DMC (Define Macro)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*DMC <macro label>, <macro definition>",
+    "summary": "Define a macro: a label that expands to a command sequence."
+  },
+  {
+    "name": "*EMC (Enable Macro)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*EMC <enable>",
+    "summary": "Enable or disable macro expansion."
+  },
+  {
+    "name": "*ESE (Standard Event Status Enable)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*ESE <mask_argument>",
+    "summary": "Mask of the Standard Event Status Register bits that feed the status byte."
+  },
+  {
+    "name": "*ESR (Standard Event Status Register)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*ESR",
+    "summary": "Read and clear the Standard Event Status Register."
+  },
+  {
+    "name": "*GMC (Get Macro Contents)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*GMC? <macro label>",
+    "summary": "Return the definition of a macro."
+  },
+  {
+    "name": "*IDN (Identification Number)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*IDN?",
+    "summary": "Manufacturer, model, serial number and firmware version."
+  },
+  {
+    "name": "*LMC (Learn Macro)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*LMC?",
+    "summary": "List the labels of all defined macros."
+  },
+  {
+    "name": "*LRN (Learn Device Setup)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*LRN?",
+    "summary": "Return the complete setup as a block that :SYSTem:SETup can load back."
+  },
+  {
+    "name": "*OPC (Operation Complete)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*OPC",
+    "summary": "Set the OPC bit, or answer 1, when pending operations are done."
+  },
+  {
+    "name": "*OPT (Option Identification)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*OPT?",
+    "summary": "Installed options (query)."
+  },
+  {
+    "name": "*PMC (Purge Macro)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*PMC",
+    "summary": "Delete all macros."
+  },
+  {
+    "name": "*RCL (Recall)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*RCL <value>",
+    "summary": "Recall a setup from one of the internal setup memories."
+  },
+  {
+    "name": "*RST (Reset)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*RST",
+    "summary": "Reset the scope to the default setup."
+  },
+  {
+    "name": "*SAV (Save)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*SAV <value>",
+    "summary": "Save the setup to one of the internal setup memories."
+  },
+  {
+    "name": "*SRE (Service Request Enable)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*SRE <mask>",
+    "summary": "Mask of status byte bits that raise a service request."
+  },
+  {
+    "name": "*STB (Read Status Byte)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*STB?",
+    "summary": "Read the status byte without clearing it."
+  },
+  {
+    "name": "*TRG (Trigger)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*TRG",
+    "summary": "Software trigger, same as the group execute trigger."
+  },
+  {
+    "name": "*TST (Self Test)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*TST?",
+    "summary": "Run the internal self test and return the result."
+  },
+  {
+    "name": "*WAI (Wait To Continue)",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "*WAI",
+    "summary": "Hold further commands until pending operations are done."
+  },
+  {
+    "name": ":DIGital<n>:DISPlay",
+    "core": "Non-Core",
+    "subsystem": "DIGital<n>",
+    "syntax": "DIGital<n>:DISPlay <display>",
+    "summary": "Show or hide a digital channel."
+  },
+  {
+    "name": ":DIGital<n>:LABel",
+    "core": "Non-Core",
+    "subsystem": "DIGital<n>",
+    "syntax": "DIGital<n>:LABel <string>",
+    "summary": "Label text shown for a digital channel."
+  },
+  {
+    "name": ":DIGital<n>:POSition",
+    "core": "Non-Core",
+    "subsystem": "DIGital<n>",
+    "syntax": "DIGital<n>:POSition <position>",
+    "summary": "Screen position of a digital channel."
+  },
+  {
+    "name": ":DIGital<n>:THReshold",
+    "core": "Non-Core",
+    "subsystem": "DIGital<n>",
+    "syntax": "DIGital<n>:THReshold <value>",
+    "summary": "Logic threshold of the pod that holds a digital channel."
+  },
+  {
+    "name": ":DISPlay:CLEar",
+    "core": "Non-Core",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:CLEar",
+    "summary": "Clear the waveform area of the display."
+  },
+  {
+    "name": ":DISPlay:CONNect",
+    "core": "Obsolete",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:CONNect <connect>",
+    "summary": "Old form of the dot-join (vectors) setting."
+  },
+  {
+    "name": ":DISPlay:DATA",
+    "core": "Non-Core",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:DATA [<format>][,][<area>] <display data>",
+    "summary": "Read the screen as an image, or write a pixel-memory image."
+  },
+  {
+    "name": ":DISPlay:LABel",
+    "core": "Non-Core",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:LABel <value>",
+    "summary": "Show or hide channel labels."
+  },
+  {
+    "name": ":DISPlay:LABList",
+    "core": "Non-Core",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:LABList #80000524 <binary block>",
+    "summary": "Read or load the list of label texts offered for channels (up to 75)."
+  },
+  {
+    "name": ":DISPlay:ORDer",
+    "core": "Obsolete",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:ORDer?",
+    "summary": "Digital channels in screen order, top to bottom (query)."
+  },
+  {
+    "name": ":DISPlay:PERSistence",
+    "core": "Non-Core",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:PERSistence <value>",
+    "summary": "Display persistence: minimum, infinite or a time."
+  },
+  {
+    "name": ":DISPlay:SOURce",
+    "core": "Non-Core",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:SOURce <value>",
+    "summary": "Pixel memory (PMEM0-2) that :DISPlay:DATA reads and writes."
+  },
+  {
+    "name": ":DISPlay:VECTors",
+    "core": "Non-Core",
+    "subsystem": "DISPlay",
+    "syntax": "DISPlay:VECTors <vectors>",
+    "summary": "Join sample points with lines on/off."
+  },
+  {
+    "name": ":FUNCtion:CENTer",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:CENTer <frequency>",
+    "summary": "Centre frequency of the FFT display."
+  },
+  {
+    "name": ":FUNCtion:DISPlay",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:DISPlay <display>",
+    "summary": "Show or hide the math function."
+  },
+  {
+    "name": ":FUNCtion:OFFSet",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:OFFSet <offset>",
+    "summary": "Vertical offset of the math function."
+  },
+  {
+    "name": ":FUNCtion:OPERation",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:OPERation <operation>",
+    "summary": "Math operation: subtract, multiply, integrate, differentiate or FFT."
+  },
+  {
+    "name": ":FUNCtion:RANGe",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:RANGe <range>",
+    "summary": "Full-scale vertical range of the math function."
+  },
+  {
+    "name": ":FUNCtion:REFerence",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:REFerence <level>",
+    "summary": "Reference level of the math function display."
+  },
+  {
+    "name": ":FUNCtion:SCALe",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:SCALe <scale value>[<suffix>]",
+    "summary": "Vertical scale of the math function."
+  },
+  {
+    "name": ":FUNCtion:SOURce",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:SOURce <value>",
+    "summary": "Source channel of single-source math (FFT, integrate, differentiate)."
+  },
+  {
+    "name": ":FUNCtion:SPAN",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:SPAN <span>",
+    "summary": "Frequency span of the FFT display."
+  },
+  {
+    "name": ":FUNCtion:VIEW",
+    "core": "Obsolete",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtion:VIEW <view>",
+    "summary": "Old form of showing or hiding the math function."
+  },
+  {
+    "name": ":FUNCtion:WINDow",
+    "core": "Non-Core",
+    "subsystem": "FUNCtion",
+    "syntax": "FUNCtionWINDow <window>",
+    "summary": "FFT window: rectangular, Hanning, flat top."
+  },
+  {
+    "name": ":HARDcopy:DESTination",
+    "core": "Non-Core",
+    "subsystem": "HARDcopy",
+    "syntax": "HARDcopy:DESTination <destination>",
+    "summary": "Where a hardcopy goes: printer port or floppy."
+  },
+  {
+    "name": ":HARDcopy:DEVice",
+    "core": "Obsolete",
+    "subsystem": "HARDcopy",
+    "syntax": "HARDcopy:DEVice <device>",
+    "summary": "Old form of selecting the hardcopy device."
+  },
+  {
+    "name": ":HARDcopy:FACTors",
+    "core": "Non-Core",
+    "subsystem": "HARDcopy",
+    "syntax": "HARDcopy:FACTors <factors>",
+    "summary": "Print the scale factors with a hardcopy on/off."
+  },
+  {
+    "name": ":HARDcopy:FFEed",
+    "core": "Non-Core",
+    "subsystem": "HARDcopy",
+    "syntax": "HARDcopy:FFEed <ffeed>",
+    "summary": "Form feed after a printout on/off."
+  },
+  {
+    "name": ":HARDcopy:FORMat",
+    "core": "Non-Core",
+    "subsystem": "HARDcopy",
+    "syntax": "HARDcopy:FORMat <format>",
+    "summary": "Hardcopy format: TIFF, BMP, CSV or a printer type."
+  },
+  {
+    "name": ":HARDcopy:GRAYscale",
+    "core": "Non-Core",
+    "subsystem": "HARDcopy",
+    "syntax": "HARDcopy:GRAYscale <gray>",
+    "summary": "Grey-scale printout on/off."
+  },
+  {
+    "name": ":MARKer:MODE",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:MODE <mode>",
+    "summary": "Cursor mode: off, manual or measurement-driven."
+  },
+  {
+    "name": ":MARKer:X1Position",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:X1Position <position> [suffix]",
+    "summary": "Time position of the X1 cursor."
+  },
+  {
+    "name": ":MARKer:X1Y1source",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:X1Y1source <source>",
+    "summary": "Waveform the X1/Y1 cursors are attached to."
+  },
+  {
+    "name": ":MARKer:X2Position",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:X2Position <position> [suffix]",
+    "summary": "Time position of the X2 cursor."
+  },
+  {
+    "name": ":MARKer:X2Y2source",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:X2Y2source <source>",
+    "summary": "Waveform the X2/Y2 cursors are attached to."
+  },
+  {
+    "name": ":MARKer:XDELta",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:XDELta?",
+    "summary": "Time between the X cursors (query)."
+  },
+  {
+    "name": ":MARKer:Y1Position",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:Y1Position <position> [suffix]",
+    "summary": "Level of the Y1 cursor."
+  },
+  {
+    "name": ":MARKer:Y2Position",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:Y2Position <position> [suffix]",
+    "summary": "Level of the Y2 cursor."
+  },
+  {
+    "name": ":MARKer:YDELta",
+    "core": "Non-Core",
+    "subsystem": "MARKer",
+    "syntax": "MARKer:YDELta?",
+    "summary": "Level difference between the Y cursors (query)."
+  },
+  {
+    "name": ":MEASure:CLEar",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:CLEar",
+    "summary": "Remove all measurements from the screen."
+  },
+  {
+    "name": ":MEASure:COUNter",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:COUNter [<source>]",
+    "summary": "Frequency counter on a channel."
+  },
+  {
+    "name": ":MEASure:DEFine",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:DEFine <meas_spec>",
+    "summary": "Measurement definitions: threshold levels and the delay edges."
+  },
+  {
+    "name": ":MEASure:DELay",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:DELay [<source1>][,<source2>]",
+    "summary": "Time between edges of two sources."
+  },
+  {
+    "name": ":MEASure:DUTYcycle",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:DUTYcycle [<source>]",
+    "summary": "Duty cycle of a periodic signal."
+  },
+  {
+    "name": ":MEASure:FALLtime",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:FALLtime [<source>]",
+    "summary": "Fall time between the upper and lower thresholds."
+  },
+  {
+    "name": ":MEASure:FREQuency",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:FREQuency [<source>]",
+    "summary": "Frequency of the first full period on screen."
+  },
+  {
+    "name": ":MEASure:LOWer",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:LOWer <voltage>",
+    "summary": "Old form of setting the lower measurement threshold."
+  },
+  {
+    "name": ":MEASure:NWIDth",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:NWIDth [<source>]",
+    "summary": "Width of the first negative pulse."
+  },
+  {
+    "name": ":MEASure:OVERshoot",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:OVERshoot [<source>]",
+    "summary": "Overshoot after a rising edge, in percent."
+  },
+  {
+    "name": ":MEASure:PERiod",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:PERiod [<source>]",
+    "summary": "Period of the first full cycle on screen."
+  },
+  {
+    "name": ":MEASure:PHASe",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:PHASe [<source1>][,<source2>]",
+    "summary": "Phase between two sources, in degrees."
+  },
+  {
+    "name": ":MEASure:PREShoot",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:PREShoot [<source>]",
+    "summary": "Preshoot before a rising edge, in percent."
+  },
+  {
+    "name": ":MEASure:PWIDth",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:PWIDth [<source>]",
+    "summary": "Width of the first positive pulse."
+  },
+  {
+    "name": ":MEASure:RISetime",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure: RISetime [<source>]",
+    "summary": "Rise time between the lower and upper thresholds."
+  },
+  {
+    "name": ":MEASure:SCRatch",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:SCRatch",
+    "summary": "Old form of clearing the measurements."
+  },
+  {
+    "name": ":MEASure:SHOW",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:SHOW <show>",
+    "summary": "Show the measurement markers on screen on/off."
+  },
+  {
+    "name": ":MEASure:SOURce",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:SOURce <source1>[,<source2>]",
+    "summary": "Default source(s) for measurements given without a source."
+  },
+  {
+    "name": ":MEASure:TDELta",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:TDELta?",
+    "summary": "Old form: time between the start and stop markers."
+  },
+  {
+    "name": ":MEASure:TEDGe",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:TEDGe? <slope><occurrence>[,<source>]",
+    "summary": "Time of the n-th rising or falling edge relative to the trigger."
+  },
+  {
+    "name": ":MEASure:THResholds",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:THResholds {T1090 | T2080 | VOLTage}",
+    "summary": "Old form of choosing the threshold set (10-90 %, 20-80 % or voltages)."
+  },
+  {
+    "name": ":MEASure:TMAX",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:TMAX [<source>]",
+    "summary": "Old form: time of the maximum value."
+  },
+  {
+    "name": ":MEASure:TMIN",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:TMIN [<source>]",
+    "summary": "Old form: time of the minimum value."
+  },
+  {
+    "name": ":MEASure:TSTArt",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:TSTArt <value> [suffix]",
+    "summary": "Old form: position of the start time marker."
+  },
+  {
+    "name": ":MEASure:TSTOp",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:TSTOp <value> [suffix]",
+    "summary": "Old form: position of the stop time marker."
+  },
+  {
+    "name": ":MEASure:TVALue",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:TVALue? <value>, [<slope>]<occurrence>[,<source>]",
+    "summary": "Time at which the waveform crosses a level for the n-th time."
+  },
+  {
+    "name": ":MEASure:TVOLt",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:TVOLt? <value>, [<slope>]<occurrence>[,<source>]",
+    "summary": "Old form of the time-at-level measurement."
+  },
+  {
+    "name": ":MEASure:UPPer",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:UPPer <value>",
+    "summary": "Old form of setting the upper measurement threshold."
+  },
+  {
+    "name": ":MEASure:VAMPlitude",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VAMPlitude [<source>]",
+    "summary": "Amplitude: top minus base."
+  },
+  {
+    "name": ":MEASure:VAVerage",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VAVerage [<source>]",
+    "summary": "Average voltage over the screen."
+  },
+  {
+    "name": ":MEASure:VBASe",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VBASe [<source>]",
+    "summary": "Base level of a pulse waveform."
+  },
+  {
+    "name": ":MEASure:VDELta",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VDELta?",
+    "summary": "Old form: voltage between the start and stop markers."
+  },
+  {
+    "name": ":MEASure:VMAX",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VMAX [<source>]",
+    "summary": "Maximum value."
+  },
+  {
+    "name": ":MEASure:VMIN",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VMIN [<source>]",
+    "summary": "Minimum value."
+  },
+  {
+    "name": ":MEASure:VPP",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VPP [<source>]",
+    "summary": "Peak-to-peak value."
+  },
+  {
+    "name": ":MEASure:VRMS",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VRMS [<source>]",
+    "summary": "RMS value (DC included)."
+  },
+  {
+    "name": ":MEASure:VSTArt",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VSTArt <vstart_argument>",
+    "summary": "Old form: position of the start voltage marker."
+  },
+  {
+    "name": ":MEASure:VSTOp",
+    "core": "Obsolete",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VSTOp <vstop_argument>",
+    "summary": "Old form: position of the stop voltage marker."
+  },
+  {
+    "name": ":MEASure:VTIMe",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VTIMe? <vtime_argument>[,<source>]",
+    "summary": "Value of the waveform at a given time after the trigger."
+  },
+  {
+    "name": ":MEASure:VTOP",
+    "core": "Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:VTOP [<source>]",
+    "summary": "Top level of a pulse waveform."
+  },
+  {
+    "name": ":MEASure:XMAX",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:XMAX [<source>]",
+    "summary": "Time (or frequency in FFT) of the maximum value."
+  },
+  {
+    "name": ":MEASure:XMIN",
+    "core": "Non-Core",
+    "subsystem": "MEASure",
+    "syntax": "MEASure:XMIN [<source>]",
+    "summary": "Time (or frequency in FFT) of the minimum value."
+  },
+  {
+    "name": ":POD<n>:DISPlay",
+    "core": "Non-Core",
+    "subsystem": "POD<n>",
+    "syntax": "POD<n>:DISPlay <display>",
+    "summary": "Show or hide all eight digital channels of a pod."
+  },
+  {
+    "name": ":POD<n>:THReshold",
+    "core": "Non-Core",
+    "subsystem": "POD<n>",
+    "syntax": "POD<n>:THReshold <type>[<suffix>]",
+    "summary": "Logic threshold of a pod: TTL, CMOS, ECL or a voltage."
+  },
+  {
+    "name": ":ACTivity",
+    "core": "Non-Core",
+    "subsystem": "Root",
+    "syntax": "ACTivity",
+    "summary": "Clear the activity indicators and return which digital channels toggled."
+  },
+  {
+    "name": ":AER",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "AER?",
+    "summary": "Arm Event Register: whether the trigger is armed (query, clears it)."
+  },
+  {
+    "name": ":AUToscale",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "AUToscale",
+    "summary": "Autoscale on the connected signals."
+  },
+  {
+    "name": ":BLANk",
+    "core": "Non-Core",
+    "subsystem": "Root",
+    "syntax": "BLANk <source>",
+    "summary": "Hide a channel or a pixel memory."
+  },
+  {
+    "name": ":CDISplay",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "CDISplay",
+    "summary": "Clear the display and restart the acquisition."
+  },
+  {
+    "name": ":DIGitize",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "DIGitize [<source>[,...,<source>]]",
+    "summary": "Acquire once into memory for waveform transfer."
+  },
+  {
+    "name": ":ERASe",
+    "core": "Obsolete",
+    "subsystem": "Root",
+    "syntax": "ERASe",
+    "summary": "Old form of clearing a pixel memory."
+  },
+  {
+    "name": ":MERGe",
+    "core": "Non-Core",
+    "subsystem": "Root",
+    "syntax": "MERGe <pixel memory>",
+    "summary": "Copy the current display into a pixel memory."
+  },
+  {
+    "name": ":OPEE",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "OPEE<mask>",
+    "summary": "Operation Status Enable mask."
+  },
+  {
+    "name": ":OPER",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "OPER?",
+    "summary": "Operation Status Event register (query, clears it)."
+  },
+  {
+    "name": ":OVLenable",
+    "core": "Non-Core",
+    "subsystem": "Root",
+    "syntax": "OVLenable <enable_mask>",
+    "summary": "Mask of the 50-ohm overload events that feed the status."
+  },
+  {
+    "name": ":OVLRegister",
+    "core": "Non-Core",
+    "subsystem": "Root",
+    "syntax": "OVLRegister?",
+    "summary": "50-ohm overload register (query)."
+  },
+  {
+    "name": ":PRINt",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "PRINt [<options>]",
+    "summary": "Print or store the screen with the hardcopy settings."
+  },
+  {
+    "name": ":RUN",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "RUN",
+    "summary": "Start repetitive acquisitions."
+  },
+  {
+    "name": ":SERial",
+    "core": "Non-Core",
+    "subsystem": "Root",
+    "syntax": "SERial?",
+    "summary": "Serial number of the scope (query)."
+  },
+  {
+    "name": ":SINGle",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "SINGle",
+    "summary": "Arm for one acquisition."
+  },
+  {
+    "name": ":STATus",
+    "core": "Non-Core",
+    "subsystem": "Root",
+    "syntax": "STATus? <source>",
+    "summary": "Whether a channel, function or pixel memory is shown (query)."
+  },
+  {
+    "name": ":STOP",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "STOP",
+    "summary": "Stop acquisitions."
+  },
+  {
+    "name": ":TER",
+    "core": "Core",
+    "subsystem": "Root",
+    "syntax": "TER?",
+    "summary": "Trigger Event Register: whether a trigger happened (query, clears it)."
+  },
+  {
+    "name": ":VIEW",
+    "core": "Non-Core",
+    "subsystem": "Root",
+    "syntax": "VIEW <source>",
+    "summary": "Show a channel or a pixel memory."
+  },
+  {
+    "name": ":SYSTem:DATE",
+    "core": "Non-Core",
+    "subsystem": "SYSTem",
+    "syntax": "SYSTem:DATE <date>",
+    "summary": "Date of the internal clock."
+  },
+  {
+    "name": ":SYSTem:DSP",
+    "core": "Non-Core",
+    "subsystem": "SYSTem",
+    "syntax": "SYSTem:DSP <string>",
+    "summary": "Show a text message on the screen."
+  },
+  {
+    "name": ":SYSTem:ERRor",
+    "core": "Core",
+    "subsystem": "SYSTem",
+    "syntax": "SYSTem:ERRor?",
+    "summary": "Next entry of the error queue (number and text)."
+  },
+  {
+    "name": ":SYSTem:LOCK",
+    "core": "Non-Core",
+    "subsystem": "SYSTem",
+    "syntax": "SYSTem:LOCK <value>",
+    "summary": "Lock or unlock the front panel."
+  },
+  {
+    "name": ":SYSTem:SETup",
+    "core": "Core",
+    "subsystem": "SYSTem",
+    "syntax": "SYSTem:SETup <setup_data>",
+    "summary": "Read or load the setup as a binary block (same as *LRN)."
+  },
+  {
+    "name": ":SYSTem:TIME",
+    "core": "Non-Core",
+    "subsystem": "SYSTem",
+    "syntax": "SYSTem:TIME <time>",
+    "summary": "Time of the internal clock."
+  },
+  {
+    "name": ":TIMebase:DELay",
+    "core": "Obsolete",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:DELay <delay_value>",
+    "summary": "Old form of the trigger position setting."
+  },
+  {
+    "name": ":TIMebase:MODE",
+    "core": "Core",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:MODE <value>",
+    "summary": "Time base mode: main, delayed (zoom), XY or roll."
+  },
+  {
+    "name": ":TIMebase:POSition",
+    "core": "Core",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:POSition <pos>",
+    "summary": "Time from the trigger to the reference point."
+  },
+  {
+    "name": ":TIMebase:RANGe",
+    "core": "Core",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:RANGe <range_value>",
+    "summary": "Full-scale time range of the main window."
+  },
+  {
+    "name": ":TIMebase:REFerence",
+    "core": "Core",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:REFerence <reference>",
+    "summary": "Reference point on screen: left, centre or right."
+  },
+  {
+    "name": ":TIMebase:SCALe",
+    "core": "Non-Core",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:SCALe <scale_value>",
+    "summary": "Time per division of the main window."
+  },
+  {
+    "name": ":TIMebase:WINDow:POSition",
+    "core": "Core",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:WINDow:POSition <pos value>",
+    "summary": "Position of the delayed (zoom) window."
+  },
+  {
+    "name": ":TIMebase:WINDow:RANGe",
+    "core": "Core",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:WINDow:RANGe <range value>",
+    "summary": "Full-scale time range of the delayed (zoom) window."
+  },
+  {
+    "name": ":TIMebase:WINDow:SCALe",
+    "core": "Non-Core",
+    "subsystem": "TIMebase",
+    "syntax": "TIMebase:WINDow:SCALe <scale_value>",
+    "summary": "Time per division of the delayed (zoom) window."
+  },
+  {
+    "name": ":TRIGger: HFReject",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:HFReject <value>",
+    "summary": "High-frequency reject filter of the trigger path on/off."
+  },
+  {
+    "name": ":TRIGger:HOLDoff",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:HOLDoff <holdoff_time>",
+    "summary": "Trigger holdoff time."
+  },
+  {
+    "name": ":TRIGger:MODE",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:MODE <mode>",
+    "summary": "Trigger type: edge, glitch, pattern, duration, sequence, TV, SPI, I2C, CAN, LIN, USB."
+  },
+  {
+    "name": ":TRIGger: NREJect",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:NREJect <value>",
+    "summary": "Noise reject (trigger hysteresis) on/off."
+  },
+  {
+    "name": ":TRIGger:PATTern",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger: PATTern <pattern>",
+    "summary": "Pattern trigger: value and mask over the channels, optionally with an edge on one channel."
+  },
+  {
+    "name": ":TRIGger: SWEep",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SWEep <sweep>",
+    "summary": "Sweep mode: AUTO, AUTLevel or NORMal."
+  },
+  {
+    "name": ":TRIGger:THReshold",
+    "core": "Obsolete",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:THReshold <channel group>, <threshold type> [, <value>]",
+    "summary": "Old form of setting the logic threshold of a channel group."
+  },
+  {
+    "name": ":TRIGger:CAN:ACKNowledge",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:ACKNowledge <value>",
+    "summary": "CAN trigger module (N2758A): send an acknowledge bit for valid messages on/off."
+  },
+  {
+    "name": ":TRIGger:CAN:PATTern:DATA",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:PATTern:DATA <value>, <mask>",
+    "summary": "CAN trigger: data pattern and mask."
+  },
+  {
+    "name": ":TRIGger:CAN:PATTern:DATA:LENGth",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:PATTern:DATA:LENGth <length>",
+    "summary": "CAN trigger: number of data bytes in the pattern."
+  },
+  {
+    "name": ":TRIGger:CAN:PATTern:ID",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:PATTern:ID <value>, <mask>",
+    "summary": "CAN trigger: identifier pattern and mask."
+  },
+  {
+    "name": ":TRIGger:CAN:PATTern:ID:MODE",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:PATTern:ID:MODE <value>",
+    "summary": "CAN trigger: standard (11-bit) or extended (29-bit) identifier."
+  },
+  {
+    "name": ":TRIGger:CAN:SAMPlepoint",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:SAMPlepoint <value>",
+    "summary": "CAN trigger: sample point within the bit, in percent."
+  },
+  {
+    "name": ":TRIGger:CAN:SIGNal:BAUDrate",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:SIGNal:BAUDrate <baudrate>",
+    "summary": "CAN trigger: bit rate."
+  },
+  {
+    "name": ":TRIGger:CAN:SIGNal:DEFinition",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:SIGNal:DEFinition <value>",
+    "summary": "CAN trigger: which bus signal is probed (CAN_H, CAN_L, Rx, Tx, differential)."
+  },
+  {
+    "name": ":TRIGger:CAN:SOURce",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:SOURce <source>",
+    "summary": "CAN trigger: source channel."
+  },
+  {
+    "name": ":TRIGger:CAN:TRIGger",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:CAN:TRIGger <condition>",
+    "summary": "CAN trigger: condition (start of frame, data frame, error, ID and data, any ID, remote frame)."
+  },
+  {
+    "name": ":TRIGger:DURation:GREaterthan",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:DURation:GREaterthan <greater than time> [<suffix>]",
+    "summary": "Duration trigger: minimum time the pattern must last."
+  },
+  {
+    "name": ":TRIGger:DURation:LESSthan",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:DURation:LESSthan <less than time> [<suffix>]",
+    "summary": "Duration trigger: maximum time the pattern may last."
+  },
+  {
+    "name": ":TRIGger:DURation:PATTern",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:DURation:PATTern <value>, <mask>",
+    "summary": "Duration trigger: pattern and mask."
+  },
+  {
+    "name": ":TRIGger:DURation:QUALifier",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:DURation:QUALifier <qualifier>",
+    "summary": "Duration trigger: greater than, less than, in range or out of range."
+  },
+  {
+    "name": ":TRIGger:DURation:RANGe",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:DURation:RANGe <greater than time>[<suffix>],<less than time>[<suffix>]",
+    "summary": "Duration trigger: lower and upper time limits."
+  },
+  {
+    "name": ":TRIGger:[EDGE:]COUPling",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:[EDGE:]COUPling <coupling>",
+    "summary": "Edge trigger coupling: AC, DC or LF reject."
+  },
+  {
+    "name": ":TRIGger:[EDGE:]LEVel",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:[EDGE:]LEVel <level>",
+    "summary": "Edge trigger level."
+  },
+  {
+    "name": ":TRIGger:[EDGE:]REJect",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:[EDGE:]REJect <reject>",
+    "summary": "Edge trigger reject filter: off, LF or HF."
+  },
+  {
+    "name": ":TRIGger:[EDGE:]SLOPe",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger: [EDGE:]SLOPe <slope>",
+    "summary": "Edge trigger slope: rising or falling."
+  },
+  {
+    "name": ":TRIGger:[EDGE:]SOURce",
+    "core": "Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger: [EDGE:]SOURce <source>",
+    "summary": "Edge trigger source: an analog or digital channel, EXTernal or LINE."
+  },
+  {
+    "name": ":TRIGger:GLITch:GREaterthan",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:GLITch:GREaterthan <greater_than_time> [<suffix>]",
+    "summary": "Pulse width trigger: minimum width."
+  },
+  {
+    "name": ":TRIGger:GLITch:LESSthan",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:GLITch:LESSthan <less_than_time> [<suffix>]",
+    "summary": "Pulse width trigger: maximum width."
+  },
+  {
+    "name": ":TRIGger:GLITch:LEVel",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:GLITch:LEVel <level_argument>",
+    "summary": "Pulse width trigger: level."
+  },
+  {
+    "name": ":TRIGger:GLITch:POLarity",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:GLITch:POLarity <polarity>",
+    "summary": "Pulse width trigger: positive or negative pulse."
+  },
+  {
+    "name": ":TRIGger:GLITch:QUALifier",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:GLITch:QUALifier <operator>",
+    "summary": "Pulse width trigger: greater than, less than or in range."
+  },
+  {
+    "name": ":TRIGger:GLITch:RANGe",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:GLITch:RANGe <greater than time> [suffix], <less than time> [suffix]",
+    "summary": "Pulse width trigger: lower and upper width limits."
+  },
+  {
+    "name": ":TRIGger:GLITch:SOURce",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:GLITch:SOURce <source>",
+    "summary": "Pulse width trigger: source channel."
+  },
+  {
+    "name": ":TRIGger:IIC:PATTern:ADDRess",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:IIC:PATTern:ADDRess <value>",
+    "summary": "I2C trigger: address to match."
+  },
+  {
+    "name": ":TRIGger:IIC:PATTern:DATA",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:IIC:PATTern:DATA <value>",
+    "summary": "I2C trigger: data byte to match."
+  },
+  {
+    "name": ":TRIGger:IIC:SOURce:CLOCk",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:IIC:[SOURce:]CLOCk <source>",
+    "summary": "I2C trigger: SCL channel."
+  },
+  {
+    "name": ":TRIGger:IIC:SOURce:DATA",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:IIC:[SOURce:]DATA <source>",
+    "summary": "I2C trigger: SDA channel."
+  },
+  {
+    "name": ":TRIGger:IIC:TRIGger:QUALifier",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:IIC:TRIGger:QUALifier <value>",
+    "summary": "I2C trigger: data comparison for the EEPROM read condition (equal, not equal, less, greater)."
+  },
+  {
+    "name": ":TRIGger:IIC:TRIGger[:TYPE]",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:IIC:TRIGger[:TYPE] <value>",
+    "summary": "I2C trigger: condition (start, stop, 7-bit read/write frame, 10-bit write, EEPROM read, missing ack, restart)."
+  },
+  {
+    "name": ":TRIGger:LIN:SIGNal:BAUDrate",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:LIN:SIGNal:BAUDrate <baudrate>",
+    "summary": "LIN trigger: bit rate."
+  },
+  {
+    "name": ":TRIGger:LIN:SIGNal:DEFinition",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:LIN:SIGNal:DEFinition <value>",
+    "summary": "LIN trigger: probed signal (LIN bus line, Rx or Tx)."
+  },
+  {
+    "name": ":TRIGger:LIN:SOURce",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:LIN:SOURce <source>",
+    "summary": "LIN trigger: source channel."
+  },
+  {
+    "name": ":TRIGger:LIN:TRIGger",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:LIN:TRIGger <condition>",
+    "summary": "LIN trigger: condition (sync break)."
+  },
+  {
+    "name": ":TRIGger:SEQuence:COUNt",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SEQuence:COUNt <count>",
+    "summary": "Sequence trigger: how many times the trigger term must occur."
+  },
+  {
+    "name": ":TRIGger:SEQuence:EDGE",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SEQuence:EDGE{1 | 2} <source>, <slope>",
+    "summary": "Sequence trigger: edge term 1 or 2 (source and slope)."
+  },
+  {
+    "name": ":TRIGger:SEQuence:FIND",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SEQuence:FIND <value>",
+    "summary": "Sequence trigger: stage 1 condition (find)."
+  },
+  {
+    "name": ":TRIGger:SEQuence:PATTern",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SEQuence:PATTern{1 | 2} <value>, <mask>",
+    "summary": "Sequence trigger: pattern term 1 or 2."
+  },
+  {
+    "name": ":TRIGger:SEQuence:RESet",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SEQuence:RESet <value>",
+    "summary": "Sequence trigger: condition that restarts the sequence."
+  },
+  {
+    "name": ":TRIGger:SEQuence:TIMer",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SEQuence:TIMer <time_value>",
+    "summary": "Sequence trigger: timer of the reset stage, 100 ns to 10 s."
+  },
+  {
+    "name": ":TRIGger:SEQuence:TRIGger",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SEQuence:TRIGger <value>",
+    "summary": "Sequence trigger: stage 2 condition (trigger on)."
+  },
+  {
+    "name": ":TRIGger:SPI:CLOCk:SLOPe",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SPI:CLOCk:SLOPe <slope>",
+    "summary": "SPI trigger: clock edge that samples data."
+  },
+  {
+    "name": ":TRIGger:SPI:CLOCk:TIMeout",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SPI:CLOCk:TIMeout <time_value>",
+    "summary": "SPI trigger: idle clock time that marks a new frame."
+  },
+  {
+    "name": ":TRIGger:SPI:FRAMing",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SPI:FRAMing <value>",
+    "summary": "SPI trigger: frame by chip select high/low or by clock timeout."
+  },
+  {
+    "name": ":TRIGger:SPI:PATTern:DATA",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SPI:PATTern:DATA <value>, <mask>",
+    "summary": "SPI trigger: data pattern and mask."
+  },
+  {
+    "name": ":TRIGger:SPI:PATTern:WIDth",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SPI:PATTern:WIDth <width>",
+    "summary": "SPI trigger: number of bits in the pattern."
+  },
+  {
+    "name": ":TRIGger:SPI:SOURce:CLOCk",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SPI:SOURce:CLOCk <source>",
+    "summary": "SPI trigger: clock channel."
+  },
+  {
+    "name": ":TRIGger:SPI:SOURce:DATA",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SPI:SOURce:DATA <source>",
+    "summary": "SPI trigger: data channel."
+  },
+  {
+    "name": ":TRIGger:SPI:SOURce:FRAMe",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:SPI:SOURce:FRAMe <source>",
+    "summary": "SPI trigger: chip select channel."
+  },
+  {
+    "name": ":TRIGger:TV:LINE",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:TV:LINE <line_number>",
+    "summary": "TV trigger: line number."
+  },
+  {
+    "name": ":TRIGger:TV:MODE",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:TV:MODE <mode>",
+    "summary": "TV trigger: field 1 or 2, all fields, all lines or one line."
+  },
+  {
+    "name": ":TRIGger:TV:POLarity",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:TV:POLarity <polarity>",
+    "summary": "TV trigger: sync polarity."
+  },
+  {
+    "name": ":TRIGger:TV:SOURce",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:TV:SOURce <source>",
+    "summary": "TV trigger: source channel."
+  },
+  {
+    "name": ":TRIGger:TV:STANdard",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:TV:STANdard <standard>",
+    "summary": "TV trigger: video standard (generic, NTSC, PAL, PAL-M, SECAM)."
+  },
+  {
+    "name": ":TRIGger:TV:TVMode",
+    "core": "Obsolete",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:TV:TVMode <value>",
+    "summary": "Old form of the TV trigger mode."
+  },
+  {
+    "name": ":TRIGger:USB:SOURce:DMINus",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:USB:SOURce:DMINus <source>",
+    "summary": "USB trigger: D- channel."
+  },
+  {
+    "name": ":TRIGger:USB:SOURce:DPLus",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:USB:SOURce:DPLus <source>",
+    "summary": "USB trigger: D+ channel."
+  },
+  {
+    "name": ":TRIGger:USB:SPEed",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:USB:SPEed <value>",
+    "summary": "USB trigger: low or full speed."
+  },
+  {
+    "name": ":TRIGger:USB:TRIGger",
+    "core": "Non-Core",
+    "subsystem": "TRIGger",
+    "syntax": "TRIGger:USB:TRIGger <value>",
+    "summary": "USB trigger: condition (start of packet, end of packet, reset, suspend, ...)."
+  },
+  {
+    "name": ":EXTernal:BWLimit",
+    "core": "Core",
+    "subsystem": "EXTernal",
+    "syntax": "EXTernal:BWLimit <bwlimit>",
+    "summary": "Compatibility only: always off (use :TRIGger:HFReject)."
+  },
+  {
+    "name": ":EXTernal:IMPedance",
+    "core": "Core",
+    "subsystem": "EXTernal",
+    "syntax": "EXTernal:IMPedance <value>",
+    "summary": "Impedance of the external trigger input."
+  },
+  {
+    "name": ":EXTernal:INPut",
+    "core": "Obsolete",
+    "subsystem": "EXTernal",
+    "syntax": "EXTernal:INPut <impedance>",
+    "summary": "Old form of the external trigger impedance."
+  },
+  {
+    "name": ":EXTernal:PMODe",
+    "core": "Obsolete",
+    "subsystem": "EXTernal",
+    "syntax": "EXTernal:PMODe <pmode value>",
+    "summary": "Old form: probe sensing of the external trigger input."
+  },
+  {
+    "name": ":EXTernal:PROBe",
+    "core": "Core",
+    "subsystem": "EXTernal",
+    "syntax": "EXTernal:PROBe <attenuation>",
+    "summary": "Probe attenuation of the external trigger input."
+  },
+  {
+    "name": ":EXTernal:PROTection[:CLEar]",
+    "core": "Core",
+    "subsystem": "EXTernal",
+    "syntax": "EXTernal:PROTection[:CLEar]",
+    "summary": "Reset the overload protection of the external trigger input."
+  },
+  {
+    "name": ":EXTernal:RANGe",
+    "core": "Core",
+    "subsystem": "EXTernal",
+    "syntax": "EXTernal:RANGe <range>[<suffix>]",
+    "summary": "Input range of the external trigger input."
+  },
+  {
+    "name": ":EXTernal:UNITs",
+    "core": "Non-Core",
+    "subsystem": "EXTernal",
+    "syntax": "EXTernal:UNITs <units>",
+    "summary": "Units of the external trigger input: volts or amperes."
+  },
+  {
+    "name": ":WAVeform:BYTeorder",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:BYTeorder <value>",
+    "summary": "Byte order of WORD waveform data: MSB or LSB first."
+  },
+  {
+    "name": ":WAVeform:COUNt",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:COUNt?",
+    "summary": "Number of averages in the waveform data (query)."
+  },
+  {
+    "name": ":WAVeform:DATA",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:DATA?",
+    "summary": "Waveform data of the selected source as a binary block."
+  },
+  {
+    "name": ":WAVeform:FORMat",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:FORMat <value>",
+    "summary": "Waveform data format: WORD, BYTE or ASCii."
+  },
+  {
+    "name": ":WAVeform:POINts",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:POINts <# points>",
+    "summary": "Number of waveform points to transfer."
+  },
+  {
+    "name": ":WAVeform:PREamble",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:PREamble?",
+    "summary": "Format, type, point count and scaling of the waveform data."
+  },
+  {
+    "name": ":WAVeform:SOURce",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:SOURce <source>",
+    "summary": "Source of the waveform data: a channel, the math function or a pod."
+  },
+  {
+    "name": ":WAVeform:TYPE",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:TYPE?",
+    "summary": "Acquisition type the waveform data was taken with (query)."
+  },
+  {
+    "name": ":WAVeform:UNSigned",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:UNSigned <unsigned>",
+    "summary": "Unsigned or signed waveform data."
+  },
+  {
+    "name": ":WAVeform:VIEW",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:VIEW <view>",
+    "summary": "Record view of the waveform data; MAIN is the only value."
+  },
+  {
+    "name": ":WAVeform:XINCrement",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:XINCrement?",
+    "summary": "Time between two points (query)."
+  },
+  {
+    "name": ":WAVeform:XORigin",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:XORigin?",
+    "summary": "Time of the first point (query)."
+  },
+  {
+    "name": ":WAVeform:XREFerence",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:XREFerence?",
+    "summary": "Reference point index for X (query)."
+  },
+  {
+    "name": ":WAVeform:YINCrement",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:YINCrement?",
+    "summary": "Value per data count (query)."
+  },
+  {
+    "name": ":WAVeform:YORigin",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:YORigin?",
+    "summary": "Value at the Y reference (query)."
+  },
+  {
+    "name": ":WAVeform:YREFerence",
+    "core": "Core",
+    "subsystem": "WAVeform",
+    "syntax": "WAVeform:YREFerence?",
+    "summary": "Data count at the Y origin (query)."
+  }
+]

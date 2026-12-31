@@ -1,0 +1,47 @@
+{
+  "dn_to_gpio": {
+    "D0": null,
+    "D1": 26,
+    "D2": 18,
+    "D3": 19,
+    "D4": 23,
+    "D5": 5,
+    "D6": 13,
+    "D7": "flash (GPIO6-11)",
+    "D8": "GPIO3 RX0",
+    "D9": "GPIO1 TX0",
+    "D10": 22,
+    "D11": 21,
+    "D12": 17,
+    "D13": 16,
+    "D14": 15,
+    "D15": "flash (GPIO6-11)"
+  },
+  "ch1": 26,
+  "ch2": 25,
+  "ext": 4,
+  "ch1_idle": null,
+  "ch2_idle": null,
+  "uart_tx": "D9",
+  "uart_rx": "D8",
+  "flash": [
+    "D15",
+    "D7"
+  ],
+  "en": null,
+  "unmapped": [
+    "D0"
+  ],
+  "unused_gpio": [
+    0,
+    2,
+    12,
+    14,
+    27,
+    32,
+    33
+  ],
+  "idle_toggling": [],
+  "ext_idle_hits": 1,
+  "mapped": "2026-12-06 18:11"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "agilent-54622d",
+  "description": "Control an Agilent 54622D mixed-signal oscilloscope over RS-232 or GPIB (NI GPIB-USB-HS without NI drivers): measurements, waveforms, screenshots, setups, protocol decoding, pixel-memory overlays. Windows and Linux.",
+  "version": "0.1.0",
+  "author": { "name": "klubalo", "url": "https://github.com/klubalo" },
+  "repository": "https://github.com/klubalo/skill-agilent-54622d",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["oscilloscope", "agilent", "54622d", "54600", "scpi", "gpib", "rs-232", "test-equipment"]
+}

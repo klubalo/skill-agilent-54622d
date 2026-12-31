@@ -1,0 +1,14 @@
+# Keysight's manuals stay local (cmds.py --doc and gen_commands.py read them from docs/)
+skills/agilent-54622d/docs/9018-*.md
+# setups saved by the hardware tests on your own scope
+skills/agilent-54622d/testbench/backups/
+# your own XY audio files
+skills/agilent-54622d/testbench/xy-data/*.flac
+skills/agilent-54622d/testbench/xy-data/*.wav
+skills/agilent-54622d/testbench/xy-data/*.mp3
+# screen pictures saved by bench.py
+skills/agilent-54622d/testbench/bench_results/*.tif
+__pycache__/
+.ruff_cache/
+# traces saved from the scope for bench.py part C (binary; bench skips them when missing)
+skills/agilent-54622d/testbench/bench_data/*.tif

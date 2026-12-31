@@ -1,0 +1,124 @@
+{
+ "label": "windows-rs232-1204",
+ "when": "2026-12-06 13:17",
+ "env": {
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.11",
+  "idn": "AGILENT TECHNOLOGIES,54622D,US00000000,A.02.31",
+  "transport": "SerialTransport",
+  "port": "COM5",
+  "baud": 57600,
+  "fast_lf": true,
+  "pyserial": "3.5",
+  "pyusb": "1.3.1",
+  "skill_sha1": "1895692550"
+ },
+ "note": "measured with the pre-release copy of bench.py (same workload)",
+ "rows": {
+  "B: connect (open + sync)": {
+   "s": 0.02716519997920841,
+   "bytes": null,
+   "note": ""
+  },
+  "A: *IDN? round trip (median 20)": {
+   "s": 0.012538750015664846,
+   "bytes": null,
+   "note": ""
+  },
+  "A: :TIMebase:SCALe? (median 20)": {
+   "s": 0.006032250006683171,
+   "bytes": null,
+   "note": ""
+  },
+  "A: :MEASure:VPP? (median 10)": {
+   "s": 0.015044549945741892,
+   "bytes": null,
+   "note": ""
+  },
+  "A: *LRN? (median 3)": {
+   "s": 0.4220999999670312,
+   "bytes": 1950,
+   "note": ""
+  },
+  "A: waveform 1000 pts BYTE (median 3)": {
+   "s": 0.23205130000133067,
+   "bytes": 1000,
+   "note": ""
+  },
+  "A: waveform 2000 pts WORD (median 3)": {
+   "s": 0.8554277999792248,
+   "bytes": 4000,
+   "note": ""
+  },
+  "A: TIFF GRATicule (1-bit)": {
+   "s": 0.9771460000192747,
+   "bytes": 3644,
+   "note": ""
+  },
+  "A: TIFF SCReen (8-bit)": {
+   "s": 8.010812600026838,
+   "bytes": 25490,
+   "note": ""
+  },
+  "A: BMP (:PRINt? BMP)": {
+   "s": 37.538478700094856,
+   "bytes": 179766,
+   "note": ""
+  },
+  "B: state() snapshot (median 3)": {
+   "s": 0.6383657000260428,
+   "bytes": null,
+   "note": ""
+  },
+  "B: restore_state() (median 3)": {
+   "s": 0.44480729999486357,
+   "bytes": null,
+   "note": ""
+  },
+  "B: trigger_edge AUTO (median 5)": {
+   "s": 0.0207945000147447,
+   "bytes": null,
+   "note": ""
+  },
+  "B: acquire_single 200 us/div (median 5)": {
+   "s": 0.07780359999742359,
+   "bytes": null,
+   "note": ""
+  },
+  "B: measure FREQuency (median 5)": {
+   "s": 0.02909099997486919,
+   "bytes": null,
+   "note": ""
+  },
+  "B: errors() empty (median 5)": {
+   "s": 0.00648779992479831,
+   "bytes": null,
+   "note": ""
+  },
+  "B: capture analog 1000 pts (median 5)": {
+   "s": 0.2783841999480501,
+   "bytes": null,
+   "note": ""
+  },
+  "B: capture POD1 1000 pts (median 5)": {
+   "s": 0.2833675999427214,
+   "bytes": null,
+   "note": ""
+  },
+  "B: learn *LRN? (median 5)": {
+   "s": 0.42182510008569807,
+   "bytes": null,
+   "note": ""
+  },
+  "B: restore :SYSTem:SETup + sync (median 3)": {
+   "s": 0.40813919994980097,
+   "bytes": null,
+   "note": ""
+  },
+  "B: screen_image() default (median 2)": {
+   "s": 8.180772949999664,
+   "bytes": null,
+   "note": ""
+  }
+ }
+}
