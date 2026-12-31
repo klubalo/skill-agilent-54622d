@@ -10,5 +10,3 @@ skills/agilent-54622d/testbench/xy-data/*.mp3
 skills/agilent-54622d/testbench/bench_results/*.tif
 __pycache__/
 .ruff_cache/
-# traces saved from the scope for bench.py part C (binary; bench skips them when missing)
-skills/agilent-54622d/testbench/bench_data/*.tif

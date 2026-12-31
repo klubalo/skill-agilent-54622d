@@ -7,7 +7,7 @@ comparable across machines (Windows vs Linux) and skill versions.
   B  high-level operations: state()/restore_state(), trigger, acquire,
      measure, capture, setup learn/restore, screen_image()
   C  pixel-memory writes: trace restore of three scope-made traces
-     (``bench_data/``, local only - skipped when missing) and a dither trace into PMEM2 (each read back and
+     (``bench_data/``; skipped when missing) and a dither trace into PMEM2 (each read back and
      pixel-checked), write_picture of four pictures (oracle-verified by
      write_picture).  PMEM0-2 are saved first and put back.
 
@@ -115,7 +115,7 @@ def part_c(s, pmem, data_dir):
             with open(path, "rb") as f:
                 traces.append((f"trace {n} B (scope-made)", f.read()))
         else:
-            print(f"C: {path} missing - skipped (not in git; save your own with "
+            print(f"C: {path} missing - skipped (save one with "
                   f"`scope.py trace save N {os.path.basename(path)}`, see BENCHMARK.md)")
     dither = pmem.frame_from_fn(
         lambda x, y: 60 <= y < 100 and ((x // 8) % 2 == 0) == (x % 2 == 0))

@@ -21,7 +21,7 @@ Use `--out testbench/bench_results` to drop the JSON next to the others.
 |---|---|---|
 | A | transfers: `*IDN?` / short query / `:MEAS:VPP?` round trips, `*LRN?`, waveform 1000 pts BYTE and 2000 pts WORD, GRATicule TIFF, screen TIFF, `:PRINt? BMP`; `--max` adds the MAXimum record (2.5 M pts, one channel) | ESP rig (bench square) |
 | B | `connect`, `state()` / `restore_state()`, `trigger_edge`, `acquire_single`, `measure`, `errors()`, `capture` analog and POD1, `learn` / `restore` setup, `screen_image()` | ESP rig |
-| C | `write_trace` into PMEM2 of three scope-made traces (`bench_data/trace_1370/4473/31861.tif`; not in git - saved from a scope with `scope.py trace save`, skipped when missing) and a 5766 B dither trace, each read back and pixel-checked; `write_picture` of a small sine line, a sparse 180-row picture, full-screen noise and 40 dither rows (each oracle-verified by `write_picture`) | nothing; a skill without `pmem.py` skips C |
+| C | `write_trace` into PMEM2 of three scope-made traces (`bench_data/trace_1370/4473/31861.tif`, saved from the scope with `scope.py trace save`; skipped when missing) and a 5766 B dither trace, each read back and pixel-checked; `write_picture` of a small sine line, a sparse 180-row picture, full-screen noise and 40 dither rows (each oracle-verified by `write_picture`) | nothing; a skill without `pmem.py` skips C |
 
 PMEM0-2 are saved first (also as `<label>_pmemN_before.tif` in `--out`) and
 put back, pixel-checked; the scope setup is restored and compared.  MAXimum
