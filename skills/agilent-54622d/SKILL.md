@@ -371,7 +371,7 @@ ni.FindLstn(0, range(1, 31)); ni.Send(0, 7, b"*RST"); ni.ibclr(ud); ni.ibtrg(ud)
   Recovery is a **physical replug** - unbind/bind and `authorized=0/1` do not
   bring it back.  A `-110`/`-71` storm in `dmesg` means the cable, not the
   scope or the software.
-- **The full test battery passed on Linux (2026-12-07, RPi 5):** `--only
+- **The full test battery passed on Linux (2026-12-07, RPi 4):** `--only
   counter` 4/4, `rig_test.py` 71/71 (257 s), `scope_test.py` **119/119**
   (296 s), `cli_check.py` **10/10** and both `bench.py` runs (GPIB and
   RS-232, `--max`) - numbers in `testbench/BENCHMARK.md`.  Open the RS-232

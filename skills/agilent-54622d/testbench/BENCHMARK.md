@@ -207,7 +207,7 @@ round-3 code alike (4 runs, every B row within noise of each other).
 
 ## Results - Linux, 2026-12-07 (GPIB and RS-232)
 
-Machine: Raspberry Pi 5, Debian, kernel 6.18.65+rpt-rpi-v8 aarch64,
+Machine: Raspberry Pi 4, Debian, kernel 6.18.65+rpt-rpi-v8 aarch64,
 Python 3.13.5, pyserial 3.5.  Two pyusb installs: **1.3.1 in the user
 site-packages** (what `python3` picks, and what the numbers below used) and
 **1.2.1-2 in the distro packages** (`python3 -I` ignores the user site and
